@@ -268,4 +268,8 @@ public class User {
                     " (" + currentDailyChallenge.getProgressString() + ")");
         }
     }
+
+    public void setXp(int newXp) {
+        this.xp = newXp;
+    }
 }
